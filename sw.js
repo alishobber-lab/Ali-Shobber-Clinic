@@ -1,5 +1,5 @@
 // Offline support: cache the app shell. API calls (Gemini, Google) are never cached.
-const CACHE = 'clinic-flat-v3';
+const CACHE = 'clinic-flat-v4';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
